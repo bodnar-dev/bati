@@ -2,3 +2,4 @@ packages:
   - "packages/*"
   - "boilerplates/*"
   - "website"
+trustLockfile: true
